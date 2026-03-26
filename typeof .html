@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+<meta charset="UTF-8">
+<title>Conversão de Tipos</title>
+</head>
+<body>
+
+<script>
+// variáveis
+let numero = 50;
+let texto = "100";
+
+// conversãi 
+let numeroParaString = String(numero);
+let stringParaNumero = Number(texto);
+
+// saída
+document.write(`Número : ${numero} - Tipo: ${typeof numero} <br>`);
+document.write(`Convertido para string: ${numeroParaString} - Tipo: ${typeof numeroParaString} <br><br>`);
+
+document.write(`Texto : ${texto} - Tipo: ${typeof texto} <br>`);
+document.write(`Convertido para número: ${stringParaNumero} - Tipo: ${typeof stringParaNumero}`);
+</script>
+
+</body>
+</html>
